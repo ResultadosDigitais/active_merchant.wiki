@@ -4,7 +4,7 @@ No gemfile do saas-internal, é usado a [branch **rd_improvements_update**](http
 
 2 - Após as modificações, abrir o PR. Mas **atenção nesse passo**, pois o active merchant da RD Station é um fork do original. Por esse motivo, o target default para a comparação e merge será o [repositório original](https://github.com/activemerchant/active_merchant). Portanto, é preciso alterar para a branch **rd_improvements_update** do owner **ResultadosDigitais**.
 
-3 - Como o CI configurado, o caminho mais fácil encontrado para rodar os testes foi através do docker.
+3 - Como o CI não está configurado, o caminho mais fácil encontrado para rodar os testes foi através do docker.
 
 ```dockerfile
 # Dockerfile.development
